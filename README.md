@@ -1,1 +1,1 @@
-# Kamus-bahasa-Tetun-Indonesia
+# KamusbahasaTimorLesteIndonesia
