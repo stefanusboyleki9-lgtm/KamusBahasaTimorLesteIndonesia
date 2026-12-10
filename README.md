@@ -1,1 +1,1 @@
-# KamusbahasaTimorLesteIndonesia
+# KamusBahasaTimorLesteIndonesia
